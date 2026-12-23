@@ -1,6 +1,4 @@
 ---
-title: Welcome to Quartz
+title: Ryan's Website
 ---
-
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Welcome to my website! This is a project for documenting my interests and preserving pieces of inspiration in a 'digital garden'-esque format.
