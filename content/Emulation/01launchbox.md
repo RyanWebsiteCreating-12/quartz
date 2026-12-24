@@ -14,3 +14,5 @@ Automatic artwork and metadata downloads are also incredible, as it speeds up or
 ![02launchbox](02launchbox.png)
 
 I find it incredible that fan-made ROM hacks can sit seamlessly next to the official release of Pokémon LeafGreen and not look out of place at all. On that note, if you are a Pokémon fan, but haven't tried any ROM hacks, give them a go!  
+
+[Home](index.md)

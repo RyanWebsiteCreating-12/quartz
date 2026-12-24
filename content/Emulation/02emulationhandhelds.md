@@ -21,3 +21,5 @@ The TrimUI Brick stood out to me due to its extreme pixel density, with 400 pixe
 ![03trimuibrick](03trimuibrick.jpg)
 
 Through PortMaster, I was able to install Undertale and Balatro on the Brick, which have consumed most of my time with the handheld. A large number of the games on PortMaster don't work as they should due to the Brick's lack of an analogue stick, but finding compatible games has become a fun experiment.
+
+[Home](index.md)

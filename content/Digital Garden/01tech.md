@@ -16,3 +16,5 @@ This image was also pulled from Reddit, and was what originally inspired me to c
 Another image pulled from Reddit, this time featuring the KZ ZSN Pro X IEMs I talked about in my [IEMs](01iems.md) page! While the IEMs drew me in, the metal construction of the phone and modded iPod are what kept me engrossed. I haven't seen a device that has the charm of this metal sliding phone, aside from something niche like the Anbernic RG Rotate (see below). Although it is unlikely due to 4G LTE and 5G connectivity, as well as battery restrictions and large screen requirements for modern phones, I would love to see a return to quirky, fun phone design in place of the glass slabs we have now.
 
 ![04tech](04tech.jpg)
+
+[Home](index.md)

@@ -14,3 +14,5 @@ Not only does this port make the game more playable by separating menus onto the
 ![03emerald3ds](03emerald3ds.png)
 
 I have also been using the modded 3DS' capabilities to play through games I never experienced when I was younger. Right now, the 3DS title I am playing through is Shin Megami Tensei IV. I haven't played enough to give an in-depth opinion, but the gameplay loop is quite enjoyable and the game looks lovely.
+
+[Home](index.md)
