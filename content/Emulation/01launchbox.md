@@ -1,3 +1,6 @@
+---
+title: LaunchBox
+---
 [Launchbox](https://www.launchbox-app.com) is a launcher for every game you have on your PC. This spans PC games from any storefront (Steam, Epic Games, etc.), to emulated games from any console you choose. I choose to only include emulated games, as I like to separate games I own from games I don't. 
 
 *Note: I do not include Steam or other digital storefronts as games I own, as purchasing a licence does not mean you own the game. I do, however, endorse Steam's pro-consumer practices. They are likely the best digital storefront (sans GOG DRM-free purchases), if you had to choose one.*
