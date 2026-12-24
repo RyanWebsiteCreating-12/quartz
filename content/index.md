@@ -11,3 +11,4 @@ Welcome to my website! This is a project for documenting my interests and preser
 ## Emulation
 
 [LaunchBox](01launchbox.md)
+[Emulation Handhelds](02emulationhandhelds.md)
