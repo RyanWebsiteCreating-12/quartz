@@ -13,5 +13,14 @@ The KZ EDC is the cheapest pair of IEMs that I have used, and cost me around $10
 
 # Tangzu Wan'er S.G
 
+The Tangzu Wan'er S.G cost me around $30, and is my personal favourite IEM. The sound is slightly more bassy than the EDC, but is still by no means a bass-heavy profile. The fit isn't as good as the EDC, but I prefer the design of the Wan'er. These are the IEMs I use most often for everyday listening or gaming.
+
+![02tangzuwanersg](02tangzuwanersg.jpg)
+
+# KZ ZSN Pro X
+
+The KZ ZSN Pro X also cost me around $30, and is the most 'fun' IEM I own. This is by far the most bass-heavy IEM I own, making it incredibly enjoyable for listening to any genre that has pronounced bass. The fit of these IEMs is not great (less than ideal for a bass-heavy target), but the sheer amount of bass makes them unbelievably fun. If I wanted to smile listening to music, these are the IEMs I'd choose.
+
+![03kzzsnprox](03kzzsnprox.jpg)
 
 [Home](index.md)
