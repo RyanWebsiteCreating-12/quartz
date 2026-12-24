@@ -8,3 +8,6 @@ Welcome to my website! This is a project for documenting my interests and preser
 ## Audio
 
 [IEMs](01iems.md)
+## Emulation
+
+[LaunchBox](01launchbox.md)
