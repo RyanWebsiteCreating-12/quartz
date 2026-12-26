@@ -14,6 +14,7 @@ Welcome to my website! This is a project for documenting my interests and preser
 ## Digital Garden
 
 [Tech](01tech.md)
+[Cars](02cars.md)
 ## Emulation
 
 [LaunchBox](01launchbox.md)
